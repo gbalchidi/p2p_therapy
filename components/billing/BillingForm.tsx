@@ -206,17 +206,19 @@ export default function BillingForm({ userData, selectedPlan, onComplete, onBack
 
   const getPlanPrice = (plan: Plan): string => {
     switch (plan) {
-      case 'basic': return '299₽'
-      case 'family': return '499₽'
-      case 'premium': return '699₽'
+      case 'free': return '0₽'
+      case 'anticrisis': return '690₽'
+      case 'unlimited': return '1990₽'
+      default: return '0₽'
     }
   }
 
   const getPlanDescription = (plan: Plan): string => {
     switch (plan) {
-      case 'basic': return 'Базовый тариф'
-      case 'family': return 'Семейный тариф'
-      case 'premium': return 'Премиум тариф'
+      case 'free': return 'Бесплатный тариф'
+      case 'anticrisis': return 'Тариф Антикризис'
+      case 'unlimited': return 'Безлимитный тариф'
+      default: return 'Тариф'
     }
   }
 

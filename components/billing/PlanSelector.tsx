@@ -96,7 +96,7 @@ export default function PlanSelector({ selectedPlan, onPlanSelect, onBack }: Pla
                 ? 'border-primary bg-primary/5'
                 : 'border-gray-200 hover:border-primary/30 bg-gray-50'
             } ${plan.popular ? 'ring-2 ring-primary/30' : ''}`}
-            onClick={() => onPlanSelect(plan.id)}
+            onClick={() => onPlanSelect(plan.id as Plan)}
           >
             {/* Popular Badge */}
             {plan.popular && (

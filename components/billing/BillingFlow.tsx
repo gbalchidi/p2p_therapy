@@ -52,7 +52,7 @@ export default function BillingFlow() {
 
   const handlePlanSelect = (plan: Plan) => {
     // Get plan price for tracking
-    const planPrices = { basic: 299, family: 499, premium: 699 }
+    const planPrices = { free: 0, anticrisis: 690, unlimited: 1990 }
     const price = planPrices[plan] || 0
     
     setState(prev => ({ ...prev, selectedPlan: plan }))
@@ -68,7 +68,7 @@ export default function BillingFlow() {
   }
 
   const handleBillingComplete = () => {
-    const planPrices = { basic: 299, family: 499, premium: 699 }
+    const planPrices = { free: 0, anticrisis: 690, unlimited: 1990 }
     const price = planPrices[state.selectedPlan] || 0
     
     // Track payment initiation

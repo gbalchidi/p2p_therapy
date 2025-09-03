@@ -74,12 +74,14 @@ export default function RegistrationForm({
 
   const getPlanDisplayName = (plan: Plan) => {
     switch (plan) {
-      case 'basic':
-        return 'Базовый тариф (299₽/мес)'
-      case 'family':
-        return 'Семейный тариф (499₽/мес)'
-      case 'premium':
-        return 'Премиум тариф (699₽/мес)'
+      case 'free':
+        return 'Бесплатный тариф'
+      case 'anticrisis':
+        return 'Антикризис (690₽/мес)'
+      case 'unlimited':
+        return 'Безлимит (1990₽/мес)'
+      default:
+        return 'Тариф'
     }
   }
 
